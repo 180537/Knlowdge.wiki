@@ -14,9 +14,9 @@
   * [Release Plans](#)
   * [Developer Guide](#)
   * [Known issues](#)
-  * [Release Notes](https://github.com/180537/Knlowdge_repo/labels/Release%20Notes){:target="_blank" rel="noopener"}
-  * [Innovations](https://github.com/180537/Knlowdge_repo/issues?q=is%3Aopen+label%3AICON+label%3AInnovation){:target="_blank" rel="noopener"}
-
+  * [Release Notes](https://github.com/180537/Knlowdge_repo/labels/Release%20Notes)
+  * [Innovations](https://github.com/180537/Knlowdge_repo/issues?q=is%3Aopen+label%3AICON+label%3AInnovation)
+  *<a href="https://github.com/180537/Knlowdge_repo/labels/Release%20Notes" target="_blank">example</a>
 
  <details>
   <summary><i><b>Supersonic</b><i></summary>
