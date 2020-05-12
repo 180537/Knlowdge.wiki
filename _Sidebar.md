@@ -15,7 +15,7 @@
   * [Developer Guide](#)
   * [Known issues](#)
   * [Release Notes](https://github.com/180537/Knlowdge_repo/labels/Release%20Notes)
-  * [Innovations](#)
+  * [Innovations](https://github.com/180537/Knlowdge_repo/issues?q=is%3Aopen+label%3AICON+label%3AInnovation)
 
 
  <details>
